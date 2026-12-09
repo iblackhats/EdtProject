@@ -19,10 +19,6 @@ interval choices, figures, acquisition controls, simulation and a JSON summary.
 Saved notebook outputs were executed on the actual recordings. The simulation is
 explicitly labelled synthetic; no real EEG result is replaced with simulation.
 
-Use the notes mapping and viva checklist at the beginning/end of the notebook.
-Report actual results and uncertainty. Earlier data inspection means exploratory
-internal validation, not untouched external confirmation. No grade is guaranteed.
-
 ACTUAL SAVED RESULTS (197 PATIENTS, 5 OUTER FOLDS)
 - Mean fold AUC: scalar baseline 0.6082; 19-electrode baseline 0.5282;
   nested selection procedure 0.7013. Its pooled OOF AUC is 0.6978.
